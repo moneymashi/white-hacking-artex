@@ -13,7 +13,7 @@ docs/report/.daily-report.lock
 .venv/
 
 # Authenticated operational evidence
-evidence/
+/evidence/
 
 # Local backups / secrets / build outputs (not for the shared repo)
 /kblife-white-hacking-artex-*.tar.gz
