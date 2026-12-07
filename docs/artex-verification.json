@@ -1,0 +1,69 @@
+{
+  "verified_at": "2026-10-19T23:57:40.554364+09:00",
+  "release": "v0.3.15-global.1",
+  "source_commit": "d6964594a0221cd921b85056d604bce9d8ce54df",
+  "images": {
+    "artex": "ghcr.io/jiwoochris/artex-global@sha256:0fc4c91263bc072f831767e4669f41cccbe02801a785d8bae6e5c819b006b19c",
+    "postgres": "postgres@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea"
+  },
+  "compose_project": "kblife-artex",
+  "checks": {
+    "health": {
+      "ok": true,
+      "service": "artex",
+      "version": "0.3.15-global.1"
+    },
+    "admin_initialized": true,
+    "admin_login": "passed; credentials and token not recorded",
+    "anonymous_settings_http_status": 401,
+    "embedded_ui_http_status": 200,
+    "postgres_healthy": true,
+    "settings_persist_after_artex_restart": {
+      "output_language": "ko",
+      "workers": 1,
+      "task_concurrency_enabled": true,
+      "task_concurrency_limit": 1,
+      "traffic_capture": true,
+      "agent_traffic_binding": true,
+      "llm_record": false,
+      "web_search_enabled": false,
+      "notify_enabled": false,
+      "constraints_inject_planner": true,
+      "constraints_inject_worker": true
+    },
+    "ports": {
+      "artex": {
+        "8787/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8787"
+          }
+        ],
+        "8788/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8788"
+          }
+        ]
+      },
+      "postgres": {
+        "5432/tcp": null
+      }
+    },
+    "target_task_count": 0,
+    "enabled_interval_trigger_count": 0,
+    "llm_keys_configured": false,
+    "env_file_mode": "0600",
+    "upstream_worktree_clean": true,
+    "source_revision_matches_image_label": true,
+    "review_original_case_ids": 24,
+    "review_normalized_scenarios": 22
+  },
+  "original_report_sha256": "de9b732bf3af14cfd15f1ff21cc8ef89b5191d93a3c8d1eaf7f92e92719bce55",
+  "limits": [
+    "No requests to KB Life target services were made as part of this work.",
+    "No LLM completion or browser-driven test was performed.",
+    "No daily vulnerability job was implemented or enabled.",
+    "Application source was not changed; source test suites were not run."
+  ]
+}

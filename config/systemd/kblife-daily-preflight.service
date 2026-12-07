@@ -1,0 +1,11 @@
+[Unit]
+Description=KB Life daily security observations and remediation advisory
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/kblife-ai/project/kblife-white-hacking-artex
+ExecStart=%h/.local/bin/uv run --locked --no-sync --project /home/kblife-ai/project/kblife-white-hacking-artex python /home/kblife-ai/project/kblife-white-hacking-artex/scripts/kblife_daily_preflight.py --email
+TimeoutStartSec=210
+TimeoutStopSec=10
+UMask=0077
+NoNewPrivileges=true

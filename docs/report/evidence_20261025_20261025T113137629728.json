@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-25",
+  "generated_at": "2026-10-25T11:31:37.465516+09:00",
+  "historical_cases": 24,
+  "vulnerability_verdict": "not_verified",
+  "observations": [
+    {
+      "host": "www.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "m.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "omobile.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "id.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "www.sfa.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "www.kbgoldenlife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "m.kbgoldenlife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    },
+    {
+      "host": "sfa-ftr.kblife.co.kr",
+      "status": "outside_window",
+      "attempted": false
+    }
+  ],
+  "analysis": {
+    "artex": "healthy",
+    "ai": "failed_or_invalid_response",
+    "recommendations": []
+  },
+  "changes": [
+    "전일 관찰 근거 없음 — 신규 기준선이며 취약점 신규 발견을 의미하지 않음."
+  ],
+  "catalog_sha256": "fa7229072a87b194ed214ecd3ebbdab978439a9660bab68cebd9d4111b629e8b"
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "host": "www.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.23"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.03
+  },
+  {
+    "host": "m.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.23"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.031
+  },
+  {
+    "host": "omobile.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.21"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.022
+  },
+  {
+    "host": "id.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.21"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.03
+  },
+  {
+    "host": "www.sfa.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": false,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "error_type": "gaierror",
+    "errno": -2,
+    "elapsed_seconds": 0.029
+  },
+  {
+    "host": "www.kbgoldenlife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.23"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.031
+  },
+  {
+    "host": "m.kbgoldenlife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.23"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.02
+  },
+  {
+    "host": "sfa-ftr.kblife.co.kr",
+    "port": 443,
+    "tcp_attempted": true,
+    "tcp_connected": false,
+    "tls_verified": false,
+    "dns_addresses": [
+      "219.248.66.21"
+    ],
+    "error_type": "TimeoutError",
+    "errno": null,
+    "elapsed_seconds": 3.036
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:00:00.312103+09:00",
+  "historical_cases": 24,
+  "vulnerability_verdict": "not_verified",
+  "observations": [
+    {
+      "host": "www.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:00.356792+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4061
+    },
+    {
+      "host": "m.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:05.422811+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4057
+    },
+    {
+      "host": "omobile.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:10.481398+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4084
+    },
+    {
+      "host": "id.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:15.567254+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4059
+    },
+    {
+      "host": "sfa.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:20.628123+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4058
+    },
+    {
+      "host": "www.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:25.688707+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4091
+    },
+    {
+      "host": "m.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:30.782293+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4058
+    },
+    {
+      "host": "sfa-ftr.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "method": "HEAD",
+      "observed_at": "2026-12-05T07:00:35.842720+09:00",
+      "error_stage": "tcp",
+      "error_category": "timeout",
+      "latency_ms": 4056
+    }
+  ],
+  "analysis": {
+    "artex": "healthy",
+    "ai": "authentication_failed",
+    "recommendations": [],
+    "provider": "openai",
+    "model": "gpt-6-astra"
+  },
+  "changes": [
+    "전일 관찰 근거 없음 — 신규 기준선이며 취약점 신규 발견을 의미하지 않음."
+  ],
+  "catalog_sha256": "fa7229072a87b194ed214ecd3ebbdab978439a9660bab68cebd9d4111b629e8b"
+}

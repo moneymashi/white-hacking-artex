@@ -1,0 +1,35 @@
+{
+  "profile_id": 2,
+  "model": "gpt-4.1-mini",
+  "connection_ok": true,
+  "latency_ms": 1870,
+  "is_default": false,
+  "pool_exclude": true,
+  "external_company_evidence_transmitted": true,
+  "test_kind": "synthetic_connection_and_approved_daily_summary",
+  "activated_at": "2026-10-25T12:40:22.793061+09:00",
+  "approval": {
+    "source": "explicit_user_reply",
+    "scope": "external historical case IDs, priorities, summaries, prerequisites; eight public hosts, status and security-header presence",
+    "excluded": "customer information, accounts, cookies, raw responses"
+  },
+  "daily_analysis_evidence": "docs/report/evidence_20261025_20261025T123943222129.json",
+  "daily_analysis_status": "ok",
+  "recommended_case_ids": [
+    "M-1",
+    "M-5",
+    "W-7",
+    "M-4",
+    "W-1"
+  ],
+  "tasks_created": 0,
+  "validation": {
+    "unit_tests_passed": 42,
+    "pyright_errors": 0,
+    "compileall": "passed",
+    "mail": "dry_run_only",
+    "timer_active": true,
+    "next_run": "2026-10-26T07:00:00+09:00"
+  },
+  "superseded_by": "docs/artex-astra-verification.json"
+}

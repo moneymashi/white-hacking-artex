@@ -1,0 +1,8 @@
+{
+  "at": "2026-10-25T12:58:12.106428+09:00",
+  "host": "api.openai.com",
+  "purpose": "outbound_https_control_no_credentials",
+  "tcp_connected": true,
+  "tls_verified": true,
+  "tls_version": "TLSv1.3"
+}

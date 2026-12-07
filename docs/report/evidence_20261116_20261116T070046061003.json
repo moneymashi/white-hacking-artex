@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-16",
+  "generated_at": "2026-11-16T07:00:00.445732+09:00",
+  "historical_cases": 24,
+  "vulnerability_verdict": "not_verified",
+  "observations": [
+    {
+      "host": "www.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:00.491231+09:00"
+    },
+    {
+      "host": "m.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:05.576188+09:00"
+    },
+    {
+      "host": "omobile.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:17.034078+09:00"
+    },
+    {
+      "host": "id.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:27.238114+09:00"
+    },
+    {
+      "host": "www.sfa.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:32.311754+09:00"
+    },
+    {
+      "host": "www.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:33.334134+09:00"
+    },
+    {
+      "host": "m.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:38.409160+09:00"
+    },
+    {
+      "host": "sfa-ftr.kblife.co.kr",
+      "status": "collecting",
+      "attempted": false,
+      "observed_at": "2026-11-16T07:00:43.479121+09:00"
+    }
+  ],
+  "analysis": {
+    "artex": "healthy",
+    "ai": "authentication_failed",
+    "recommendations": [],
+    "provider": "openai",
+    "model": "gpt-6-astra"
+  },
+  "changes": [
+    "전일 관찰 근거 없음 — 신규 기준선이며 취약점 신규 발견을 의미하지 않음."
+  ],
+  "catalog_sha256": "fa7229072a87b194ed214ecd3ebbdab978439a9660bab68cebd9d4111b629e8b"
+}

@@ -1,0 +1,107 @@
+{
+  "status": "server_delivery_verified_pending_oauth_production_setup",
+  "recipient": "moneymashi@gmail.com",
+  "subject": "[KBL-Artex] 취약점 매일배치 결과보고서",
+  "scheduled_delivery": {
+    "transport": "gmail_api_gws_oauth",
+    "server_authentication": "authenticated",
+    "report_service": "kblife-daily-preflight.service",
+    "after_report_generation": true,
+    "timer_unchanged": "07:00 Asia/Seoul",
+    "systemd_service_live_delivery": "PASS",
+    "systemd_service_exit_status": 0,
+    "next_scheduled_run": "2026-10-20T07:00:00+09:00",
+    "timer_active": true,
+    "timer_enabled": true,
+    "user_linger_enabled": true
+  },
+  "verification": {
+    "unit_tests_passed": 19,
+    "systemd_unit_validation": "PASS",
+    "gws_request_dry_run": "Superseded: local gws validation did not detect the rejected upload media type.",
+    "duplicate_delivery_suppressed": "PASS",
+    "python_compile": "PASS",
+    "gmail_body_exact_match": "PASS",
+    "refresh_token_exchange": "PASS",
+    "local_mime_dry_run": "PASS"
+  },
+  "credentials_in_report": false,
+  "assessment_execution_enabled": false,
+  "server_authentication_diagnosis": {
+    "checked_at": "2026-10-20T00:44:28.614590+09:00",
+    "browser_callback_received": true,
+    "oauth_error": "invalid_client",
+    "oauth_error_description": "The provided client secret is invalid.",
+    "client_secret_equals_client_id": true,
+    "valid_alternative_client_config_found": false,
+    "credentials_saved": false,
+    "required_fix": "Replace ~/.config/gws/client_secret.json with the correct OAuth client JSON, then repeat Gmail login.",
+    "resolved": true
+  },
+  "client_configuration_replacement": {
+    "checked_at": "2026-10-20T00:52:15.970739+09:00",
+    "client_type": "installed",
+    "client_id": "884011449117-1mm29c9l5rv9bikf9dug62c4freausoi.apps.googleusercontent.com",
+    "secret_present_and_distinct_from_client_id": true,
+    "file_permissions": "0600",
+    "oauth_token_exchange_verified": true,
+    "next_step": "Complete branding URLs, publish app as In production, then repeat consent for a production-issued refresh token."
+  },
+  "checked_at": "2026-10-20T01:03:52.063161+09:00",
+  "initial_connector_delivery": {
+    "message_id": "1a154cdfadf0d33d",
+    "to_matches": true,
+    "subject_matches": true,
+    "body_matches": true,
+    "labels": [
+      "UNREAD",
+      "SENT",
+      "INBOX"
+    ],
+    "transport": "gmail_connector",
+    "report": "docs/report/report_20261020.md",
+    "report_sha256": "e21c697abf9ea58a05662eab5f6e89689028baa8ac77674c9dfdc0627f4a1f83"
+  },
+  "live_delivery": {
+    "message_id": "1a154e3565d1a18d",
+    "to_matches": true,
+    "subject_matches": true,
+    "body_matches": true,
+    "labels": [
+      "UNREAD",
+      "SENT",
+      "INBOX"
+    ],
+    "transport": "gmail_api_gws_oauth",
+    "report": "docs/report/report_20261020.md",
+    "report_sha256": "df2036302e1f1b69de38cba2fda20887f2b3ce9109a5e26ec33e192bcf00d57e"
+  },
+  "server_authentication": {
+    "account": "moneymashi@gmail.com",
+    "token_valid": true,
+    "has_refresh_token": true,
+    "encryption_valid": true,
+    "storage": "encrypted",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.send",
+      "openid",
+      "https://www.googleapis.com/auth/userinfo.email"
+    ]
+  },
+  "upload_fix": {
+    "observed_error": "Gmail HTTP 400: Media type application/octet-stream is not supported.",
+    "solution": "Keep gws encrypted OAuth storage; export credentials into process memory, refresh access token, send exact MIME bytes via Gmail media upload with message/rfc822.",
+    "secrets_written_to_disk_or_logs_by_sender": false,
+    "report_or_secrets_in_process_arguments": false,
+    "additional_dependencies": []
+  },
+  "oauth_publishing": {
+    "status": "testing",
+    "source": "user_confirmed",
+    "refresh_token_lifetime_days": 7,
+    "production_transition_blocker": "Google Console requires app name, support email, public homepage URL and privacy policy URL.",
+    "pending_input": "User-managed domain and hosting for public branding pages.",
+    "reconsent_after_publish_planned": true,
+    "production_token_verified": false
+  }
+}

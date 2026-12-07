@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "status": "public_read_only_evidence_active_authenticated_regression_deferred_by_user",
+  "source_report": "docs/kblife-report.md",
+  "execution_enabled": false,
+  "scope": {
+    "selection": "external_8",
+    "selected_hosts": [
+      "www.kblife.co.kr",
+      "m.kblife.co.kr",
+      "omobile.kblife.co.kr",
+      "id.kblife.co.kr",
+      "sfa.kblife.co.kr",
+      "www.kbgoldenlife.co.kr",
+      "m.kbgoldenlife.co.kr",
+      "sfa-ftr.kblife.co.kr"
+    ],
+    "protocols": [
+      "https"
+    ],
+    "ports": [
+      443
+    ],
+    "include_subdomains": false,
+    "allow_host_discovery": false,
+    "follow_out_of_scope_redirects": false,
+    "initial_assessment_mode": "read_only_regression",
+    "candidate_hosts": [
+      {
+        "host": "www.kblife.co.kr",
+        "zone": "external",
+        "name": "홈페이지/사이버센터 PC",
+        "report_case_ids": [
+          "W-1",
+          "W-2"
+        ]
+      },
+      {
+        "host": "m.kblife.co.kr",
+        "zone": "external",
+        "name": "모바일센터 웹 및 AOS/iOS 앱 API",
+        "report_case_ids": [
+          "W-3",
+          "W-4",
+          "W-5",
+          "M-1",
+          "M-2",
+          "M-3"
+        ],
+        "notes": "M-1의 실제 인증 경로는 원문 정정 확인 필요"
+      },
+      {
+        "host": "omobile.kblife.co.kr",
+        "zone": "external",
+        "name": "옴니청약",
+        "report_case_ids": [
+          "W-6",
+          "W-7"
+        ]
+      },
+      {
+        "host": "id.kblife.co.kr",
+        "zone": "external",
+        "name": "본인인증",
+        "report_case_ids": [
+          "W-8"
+        ]
+      },
+      {
+        "host": "sfa.kblife.co.kr",
+        "zone": "external",
+        "name": "LAS PC",
+        "report_case_ids": [
+          "W-9",
+          "W-10"
+        ],
+        "notes": "2026-12-05 공식 LAS 페이지 https://sfa.kblife.co.kr/download.html 및 공개 DNS 확인에 따라 기존 www.sfa.kblife.co.kr를 sfa.kblife.co.kr로 정정"
+      },
+      {
+        "host": "www.kbgoldenlife.co.kr",
+        "zone": "external",
+        "name": "골든라이프 PC",
+        "report_case_ids": [],
+        "notes": "기존 발견 없음. 기준선 점검 후보이며 신규 취약점이 확인된 상태가 아님"
+      },
+      {
+        "host": "m.kbgoldenlife.co.kr",
+        "zone": "external",
+        "name": "골든라이프 모바일",
+        "report_case_ids": [
+          "W-11"
+        ]
+      },
+      {
+        "host": "sfa-ftr.kblife.co.kr",
+        "zone": "external",
+        "name": "LAS 태블릿 AOS/iOS 앱 API",
+        "report_case_ids": [
+          "M-4",
+          "M-5",
+          "M-6",
+          "M-7",
+          "M-8"
+        ]
+      },
+      {
+        "host": "tadmin.kblife.co.kr",
+        "zone": "internal_development",
+        "name": "홈페이지 통합관리자 개발망",
+        "report_case_ids": [
+          "W-12",
+          "W-13",
+          "W-14",
+          "W-15"
+        ]
+      },
+      {
+        "host": "goldenadm-dev1.kblife.co.kr",
+        "zone": "internal_development",
+        "name": "골든라이프 관리자 개발망",
+        "report_case_ids": [
+          "W-16"
+        ],
+        "notes": "원문 도메인 및 파라미터 오타 확인 필요"
+      }
+    ]
+  },
+  "schedule": {
+    "timezone": "Asia/Seoul",
+    "cadence": "daily",
+    "start_local": "07:00",
+    "end_local": "08:00",
+    "max_run_seconds": 3600,
+    "overlap_policy": "skip",
+    "missed_run_policy": "skip",
+    "stop_at_window_end": true,
+    "installed": false,
+    "enabled": false
+  },
+  "reporting": {
+    "directory": "docs/report",
+    "filename_pattern": "report_%Y%m%d.md",
+    "date_timezone": "Asia/Seoul",
+    "same_day_policy": "append",
+    "record_skipped_and_failed_attempts": true,
+    "include_credentials_or_raw_personal_data": false,
+    "email": {
+      "enabled": true,
+      "transport": "gmail_api_gws_oauth",
+      "sender": "moneymashi@gmail.com",
+      "to": "moneymashi@gmail.com",
+      "subject": "[KBL-Artex] 취약점 매일배치 결과보고서",
+      "body": "exact_report_utf8",
+      "gws_binary": "/home/kblife-ai/.npm-global/bin/gws",
+      "authentication_status": "authenticated",
+      "duplicate_policy": "skip_same_content_recipient_subject",
+      "unknown_delivery_policy": "hold_for_verification",
+      "authentication_checked_at": "2026-10-20T00:54:40.829513+09:00",
+      "oauth_publishing_status": "testing",
+      "production_setup_status": "pending_branding_homepage_privacy_urls",
+      "reconsent_after_publish_planned": true
+    },
+    "scheduler": {
+      "kind": "systemd_user_timer",
+      "unit": "kblife-daily-preflight.timer",
+      "on_calendar": "*-*-* 07:00:00 Asia/Seoul",
+      "mode": "public_metadata_and_remediation_advisory",
+      "installed": true,
+      "enabled": true
+    }
+  },
+  "execution_requirements": {
+    "request_limits_configured": false,
+    "test_accounts_and_fixtures_configured": false,
+    "regression_checks_validated": false,
+    "network_scope_enforcement_configured": false,
+    "scheduler_runner_implemented": false
+  },
+  "artex": {
+    "template_ids": [
+      1
+    ],
+    "task_ids": [],
+    "trigger_ids": [],
+    "binding_status": "template_saved_and_verified"
+  },
+  "notes": [
+    "이 파일은 점검 설정 명세이며 ARTEX가 자동으로 읽는 설정 파일이 아니다.",
+    "외부 8개 호스트 및 매일 07:00~08:00 Asia/Seoul은 사용자 확정값이다. 개발망 2개는 제외한다.",
+    "사용자의 /docs/report 경로는 이 프로젝트 루트 아래 docs/report로 해석한다. 파일 날짜는 한국시간을 따른다.",
+    "ARTEX 작업 생성 API는 즉시 실행을 시작하므로 범위 설정 단계에서는 작업 템플릿만 사용한다.",
+    "실제 계정 인증, 최초 인증 우회 재현, 상태 변경 검사 및 모바일 단말 검사는 후속 단계에서 별도로 구성한다.",
+    "security_advisor는 고정 공개 HEAD 메타데이터와 과거 취약점 보완 제안을 생성한다. execution_enabled와 execution_requirements는 별도의 인증·취약점 회귀 실행기 상태다.",
+    "공개 관찰 프로필 상한은 코드가 강제하며 설정값 변경으로 검사 범위를 확대하지 않는다.",
+    "07:00 KST에 생성 시작 후 기존 수신자에게 발송한다. AI 실패도 기록하며 원문 기반 조치 제안은 유지한다."
+  ],
+  "security_advisor": {
+    "enabled": true,
+    "public_metadata_enabled": true,
+    "profile": "public_https_head_only",
+    "max_requests": 8,
+    "concurrency": 1,
+    "minimum_interval_seconds": 1,
+    "collector_timeout_seconds": 45,
+    "ai": {
+      "enabled": true,
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-6-astra",
+      "timeout_seconds": 35,
+      "mode": "evidence_only_no_tools",
+      "external_evidence_approved": true,
+      "provider": "openai"
+    },
+    "artex_integration": "openai_evidence_advisor_enabled_no_task_execution"
+  },
+  "current_authorization": {
+    "recorded_at": "2026-12-06T14:23:44.914321+09:00",
+    "source": "사용자 명시 선택: 현재 외부 8개 도메인의 비로그인·읽기 점검부터 진행",
+    "mode": "public_unauthenticated_read_only",
+    "hosts": [
+      "www.kblife.co.kr",
+      "m.kblife.co.kr",
+      "omobile.kblife.co.kr",
+      "id.kblife.co.kr",
+      "sfa.kblife.co.kr",
+      "www.kbgoldenlife.co.kr",
+      "m.kbgoldenlife.co.kr",
+      "sfa-ftr.kblife.co.kr"
+    ],
+    "schemes": [
+      "https"
+    ],
+    "ports": [
+      443
+    ],
+    "methods": [
+      "GET",
+      "HEAD"
+    ],
+    "interaction": "existing public entry pages and approved-host rendering resources only",
+    "authenticated_tests_enabled": false,
+    "form_submission_enabled": false,
+    "business_state_changes_enabled": false,
+    "host_discovery_enabled": false,
+    "arbitrary_path_or_parameter_enumeration_enabled": false,
+    "out_of_scope_redirects_enabled": false,
+    "waf_bypass_enabled": false,
+    "test_accounts_required_for_current_scope": false,
+    "authenticated_regression": "deferred_outside_current_scope",
+    "evidence_directory": "evidence/YYYYMMDD/<run_id>/<domain>",
+    "schedule_timezone": "Asia/Seoul",
+    "schedule_monitoring": "07:00",
+    "schedule_evidence": "07:05"
+  }
+}

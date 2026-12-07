@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-25T12:58:42.467417+09:00",
+  "host": "www.sfa.kblife.co.kr",
+  "record_type": "A",
+  "results": [
+    {
+      "resolver": "127.0.0.53",
+      "rcode": "NXDOMAIN",
+      "answer_count": 0
+    },
+    {
+      "resolver": "1.1.1.1",
+      "rcode": "NXDOMAIN",
+      "answer_count": 0
+    }
+  ],
+  "note": "Recorded from dig output observed in this session; no assertion about internal split DNS."
+}

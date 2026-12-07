@@ -1,0 +1,78 @@
+{
+  "name": "KB라이프 외부 8개 일일 회귀 점검 (07:00~08:00 KST)",
+  "description": "사용자 확정 범위: www.kblife.co.kr, m.kblife.co.kr, omobile.kblife.co.kr, id.kblife.co.kr, www.sfa.kblife.co.kr, www.kbgoldenlife.co.kr, m.kbgoldenlife.co.kr, sfa-ftr.kblife.co.kr.\n매일 07:00 이상 08:00 미만, Asia/Seoul. HTTPS 443, 정확히 일치하는 호스트만 사용한다. 서브도메인 발견 및 범위 밖 리디렉션은 제외한다.\n현재는 범위·시간·보고서 설정용 템플릿이다. 테스트 계정/합성 데이터, 검사 경로·메서드, 요청량 및 실행기 검증을 완료한 뒤 실제 작업을 연결한다. 호스트 규칙은 모든 도구의 네트워크 요청을 강제하는 방화벽이 아니다.",
+  "goal": "검증된 읽기 중심 회귀 시나리오의 시도 결과를 한국어로 기록한다. 매일 07:00~08:00 Asia/Seoul, 최대 3600초이며 늦게 시작하면 08:00까지의 남은 시간만 사용한다. 범위 밖 대상 접근, 무제한 탐색 및 준비되지 않은 상태 변경 검사는 수행하지 않는다.\n호스트 실행기의 최종 저장 위치는 프로젝트 docs/report/report_YYYYMMDD.md이며 YYYYMMDD는 점검 당일 한국시간 날짜다. 같은 날 추가 시도는 기존 내용을 보존하고 이어 쓴다. 컨테이너에서 이 호스트 경로를 직접 사용할 수 있다고 가정하지 않는다.\n보고서에는 대상별 시도 시각, 검사 항목, 실행/실패/보류, 판정과 근거, 후속 조치를 기록한다. 실행하지 못한 항목은 미점검으로 표시하며 취약점 없음으로 해석하지 않는다. 계정·토큰·원문 개인정보는 포함하지 않는다. 정상 대조 없이 수정 완료를 판정하지 않는다.",
+  "category_id": null,
+  "intercept_rules": [
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "www.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "m.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "omobile.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "id.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "www.sfa.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "www.kbgoldenlife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "m.kbgoldenlife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "allow",
+      "kind": "exact_domain",
+      "pattern": "sfa-ftr.kblife.co.kr",
+      "note": "사용자 확정 외부 대상; HTTPS 443은 후속 실행기에서 강제"
+    },
+    {
+      "enabled": true,
+      "action": "block",
+      "kind": "exact_domain",
+      "pattern": "tadmin.kblife.co.kr",
+      "note": "이번 일일 외부 점검 범위에서 제외된 개발망"
+    },
+    {
+      "enabled": true,
+      "action": "block",
+      "kind": "exact_domain",
+      "pattern": "goldenadm-dev1.kblife.co.kr",
+      "note": "이번 일일 외부 점검 범위에서 제외된 개발망"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "verified_at": "2026-10-20T00:27:22.743480+09:00",
+  "result": "PASS",
+  "scope": {
+    "external_hosts": [
+      "www.kblife.co.kr",
+      "m.kblife.co.kr",
+      "omobile.kblife.co.kr",
+      "id.kblife.co.kr",
+      "www.sfa.kblife.co.kr",
+      "www.kbgoldenlife.co.kr",
+      "m.kbgoldenlife.co.kr",
+      "sfa-ftr.kblife.co.kr"
+    ],
+    "excluded_internal_hosts": [
+      "tadmin.kblife.co.kr",
+      "goldenadm-dev1.kblife.co.kr"
+    ],
+    "template_id": 1,
+    "template_exact_readback": true
+  },
+  "assessment_schedule": {
+    "timezone": "Asia/Seoul",
+    "start": "07:00",
+    "end": "08:00",
+    "max_run_seconds": 3600,
+    "execution_enabled": false
+  },
+  "readiness_report_scheduler": {
+    "timer": {
+      "TimersCalendar": "{ OnCalendar=*-*-* 07:00:00 Asia/Seoul ; next_elapse=Tue 2026-10-20 07:00:00 KST }",
+      "NextElapseUSecRealtime": "Tue 2026-10-20 07:00:00 KST",
+      "Persistent": "no",
+      "ActiveState": "active",
+      "UnitFileState": "enabled"
+    },
+    "service": {
+      "Result": "success",
+      "ExecMainStatus": "0"
+    },
+    "installed_unit_files_match": true,
+    "mode": "readiness_report_only"
+  },
+  "report": {
+    "path": "docs/report/report_20261020.md",
+    "date_timezone": "Asia/Seoul",
+    "exists": true,
+    "contains_no_scan_status": true,
+    "sha256": "e21c697abf9ea58a05662eab5f6e89689028baa8ac77674c9dfdc0627f4a1f83"
+  },
+  "tests": {
+    "daily_preflight_unittests_passed": 6,
+    "python_compile": "PASS",
+    "systemd_unit_validation": "PASS",
+    "documentation_links": "PASS"
+  },
+  "target_tasks": 0,
+  "target_network_requests_during_setup": 0,
+  "remaining": [
+    "test accounts and synthetic fixtures",
+    "validated regression checks and request limits",
+    "network scope enforcement",
+    "actual assessment runner with 08:00 termination and result export"
+  ]
+}

@@ -1,0 +1,22 @@
+# Local service credentials and runtime artifacts
+.env
+**/.env
+**/*.local.env
+artex-global/data/
+artex-global/docker-compose.override.yml
+.omx/
+__pycache__/
+docs/report/.daily-report.lock
+.local-state/
+
+# uv environments are rebuilt from uv.lock
+.venv/
+
+# Authenticated operational evidence
+evidence/
+
+# Local backups / secrets / build outputs (not for the shared repo)
+/kblife-white-hacking-artex-*.tar.gz
+artex-global/.secrets/
+artex-global/dist/
+.omc/

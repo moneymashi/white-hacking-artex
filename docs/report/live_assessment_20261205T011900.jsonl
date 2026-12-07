@@ -1,0 +1,18 @@
+{"kind": "authorization", "at": "2026-12-05T01:19:00.365175+09:00", "basis": "User explicitly requested an immediate public HTTPS check", "hosts": ["www.kblife.co.kr", "m.kblife.co.kr", "omobile.kblife.co.kr", "id.kblife.co.kr", "sfa.kblife.co.kr", "www.kbgoldenlife.co.kr", "m.kbgoldenlife.co.kr", "sfa-ftr.kblife.co.kr"], "request_limit": 8, "body_limit_bytes": 0, "deadline_seconds": 180, "schedule_changed": false, "credentials_used": false, "mutations": false}
+{"host": "www.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:00.365308+09:00"}
+{"host": "www.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:00.365308+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 16334}
+{"host": "m.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:17.702173+09:00"}
+{"host": "m.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:17.702173+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4098}
+{"host": "omobile.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:22.802367+09:00"}
+{"host": "omobile.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:22.802367+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4067}
+{"host": "id.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:27.871219+09:00"}
+{"host": "id.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:27.871219+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4077}
+{"host": "sfa.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:32.949958+09:00"}
+{"host": "sfa.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:32.949958+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4070}
+{"host": "www.kbgoldenlife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:38.022845+09:00"}
+{"host": "www.kbgoldenlife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:38.022845+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4169}
+{"host": "m.kbgoldenlife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:43.193190+09:00"}
+{"host": "m.kbgoldenlife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:43.193190+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4068}
+{"host": "sfa-ftr.kblife.co.kr", "status": "collecting", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:48.264345+09:00"}
+{"host": "sfa-ftr.kblife.co.kr", "status": "connection_failed", "attempted": false, "method": "HEAD", "observed_at": "2026-12-05T01:19:48.264345+09:00", "error_stage": "tcp", "error_category": "timeout", "latency_ms": 4044}
+{"kind": "complete", "at": "2026-12-05T01:19:53.311431+09:00"}

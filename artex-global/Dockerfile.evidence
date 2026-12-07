@@ -1,0 +1,9 @@
+FROM ghcr.io/jiwoochris/artex-global@sha256:0fc4c91263bc072f831767e4669f41cccbe02801a785d8bae6e5c819b006b19c
+LABEL org.opencontainers.image.revision="fdfb7a1-evidence-20261206.2"
+COPY dist/amd64/artex /app/artex
+COPY dist/evidence-ingest /app/evidence-ingest
+COPY start.sh /app/start.sh
+COPY skills/ /app/skills/
+COPY dist/evidence-scripts/ /workspace/scripts/
+COPY dist/evidence-config/ /workspace/config/
+RUN chmod 755 /root /app/artex /app/evidence-ingest /app/start.sh

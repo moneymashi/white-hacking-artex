@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-12-06T14:23:44.914321+09:00",
+  "source": "사용자 명시 선택: 현재 외부 8개 도메인의 비로그인·읽기 점검부터 진행",
+  "mode": "public_unauthenticated_read_only",
+  "hosts": [
+    "www.kblife.co.kr",
+    "m.kblife.co.kr",
+    "omobile.kblife.co.kr",
+    "id.kblife.co.kr",
+    "sfa.kblife.co.kr",
+    "www.kbgoldenlife.co.kr",
+    "m.kbgoldenlife.co.kr",
+    "sfa-ftr.kblife.co.kr"
+  ],
+  "schemes": [
+    "https"
+  ],
+  "ports": [
+    443
+  ],
+  "methods": [
+    "GET",
+    "HEAD"
+  ],
+  "interaction": "existing public entry pages and approved-host rendering resources only",
+  "authenticated_tests_enabled": false,
+  "form_submission_enabled": false,
+  "business_state_changes_enabled": false,
+  "host_discovery_enabled": false,
+  "arbitrary_path_or_parameter_enumeration_enabled": false,
+  "out_of_scope_redirects_enabled": false,
+  "waf_bypass_enabled": false,
+  "test_accounts_required_for_current_scope": false,
+  "authenticated_regression": "deferred_outside_current_scope",
+  "evidence_directory": "evidence/YYYYMMDD/<run_id>/<domain>",
+  "schedule_timezone": "Asia/Seoul",
+  "schedule_monitoring": "07:00",
+  "schedule_evidence": "07:05"
+}

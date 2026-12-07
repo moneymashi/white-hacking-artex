@@ -1,0 +1,496 @@
+{
+  "source": "2026년 기존 보고서; 현재 상태 미검증",
+  "historical_only": true,
+  "cases": [
+    {
+      "id": "W-1",
+      "hosts": [
+        "www.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-2",
+      "hosts": [
+        "www.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P2",
+      "category": "xss",
+      "title": "출력 문맥별 XSS 방어",
+      "remediation": "HTML·속성·URL·JavaScript 문맥별 인코딩과 안전한 DOM API를 적용한다. 필요한 HTML만 검증된 allowlist로 정제하고 CSP를 보조 방어로 적용한다.",
+      "acceptance": "정상 문서·파일명은 렌더링되고 고정 비파괴 테스트 입력이 각 출력 문맥에서 코드로 실행되지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "프런트엔드/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-3",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-4",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-5",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P2",
+      "category": "xss",
+      "title": "출력 문맥별 XSS 방어",
+      "remediation": "HTML·속성·URL·JavaScript 문맥별 인코딩과 안전한 DOM API를 적용한다. 필요한 HTML만 검증된 allowlist로 정제하고 CSP를 보조 방어로 적용한다.",
+      "acceptance": "정상 문서·파일명은 렌더링되고 고정 비파괴 테스트 입력이 각 출력 문맥에서 코드로 실행되지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "프런트엔드/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-6",
+      "hosts": [
+        "omobile.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-7",
+      "hosts": [
+        "omobile.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authorization",
+      "title": "객체 소유권 및 역할 인가",
+      "remediation": "인증된 주체와 객체 소유권을 서버에서 대조하고 모든 조회 경로에 동일한 권한 검사를 적용한다.",
+      "acceptance": "고정 테스트 A/B 객체에서 A의 본인 조회는 성공하고 B 객체 조회는 거부되며 응답에 B 정보가 없어야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "원문의 publishNumber/customerId 불일치 확인"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-8",
+      "hosts": [
+        "id.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-9",
+      "hosts": [
+        "www.sfa.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "custIdntfcNo의 실제 정보 종류 확인"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-10",
+      "hosts": [
+        "www.sfa.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authorization",
+      "title": "객체 소유권 및 역할 인가",
+      "remediation": "인증된 주체와 객체 소유권을 서버에서 대조하고 모든 조회 경로에 동일한 권한 검사를 적용한다.",
+      "acceptance": "고정 테스트 A/B 객체에서 A의 본인 조회는 성공하고 B 객체 조회는 거부되며 응답에 B 정보가 없어야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-11",
+      "hosts": [
+        "m.kbgoldenlife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P3",
+      "category": "deployment",
+      "title": "배포물 개발환경 정보 제거",
+      "remediation": "현재 HTML/manifest가 참조하는 배포 번들과 앱 산출물을 검사하고 개발 URL·환경 설정을 빌드 단계에서 제거한다.",
+      "acceptance": "배포 버전과 해시를 기록하고 현재 산출물에 개발망 정보가 없는지 CI 검사와 정상 서비스 스모크 테스트로 확인한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인"
+      ],
+      "automation": "artifact_review",
+      "owner_role": "빌드/배포 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-12",
+      "hosts": [
+        "tadmin.kblife.co.kr"
+      ],
+      "scope": "internal",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-13",
+      "hosts": [
+        "tadmin.kblife.co.kr"
+      ],
+      "scope": "internal",
+      "priority": "P2",
+      "category": "authorization",
+      "title": "관리자 권한·상태 전이",
+      "remediation": "서버 권한 매트릭스와 완료 상태 검증을 적용하고 조회·변경 API에 일관되게 강제한다.",
+      "acceptance": "정상 역할의 허용 작업은 성공하고 비허용 역할/완료 상태 변경은 거절되어야 하며 사후 조회의 값도 유지되어야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "관리자 서비스 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-14",
+      "hosts": [
+        "tadmin.kblife.co.kr"
+      ],
+      "scope": "internal",
+      "priority": "P2",
+      "category": "xss",
+      "title": "출력 문맥별 XSS 방어",
+      "remediation": "HTML·속성·URL·JavaScript 문맥별 인코딩과 안전한 DOM API를 적용한다. 필요한 HTML만 검증된 allowlist로 정제하고 CSP를 보조 방어로 적용한다.",
+      "acceptance": "정상 문서·파일명은 렌더링되고 고정 비파괴 테스트 입력이 각 출력 문맥에서 코드로 실행되지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "프런트엔드/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-15",
+      "hosts": [
+        "tadmin.kblife.co.kr"
+      ],
+      "scope": "internal",
+      "priority": "P2",
+      "category": "xss",
+      "title": "출력 문맥별 XSS 방어",
+      "remediation": "HTML·속성·URL·JavaScript 문맥별 인코딩과 안전한 DOM API를 적용한다. 필요한 HTML만 검증된 allowlist로 정제하고 CSP를 보조 방어로 적용한다.",
+      "acceptance": "정상 문서·파일명은 렌더링되고 고정 비파괴 테스트 입력이 각 출력 문맥에서 코드로 실행되지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "프런트엔드/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "W-16",
+      "hosts": [
+        "goldenadm-dev1.kblife.co.kr"
+      ],
+      "scope": "internal",
+      "priority": "P2",
+      "category": "authorization",
+      "title": "관리자 권한·상태 전이",
+      "remediation": "서버 권한 매트릭스와 완료 상태 검증을 적용하고 조회·변경 API에 일관되게 강제한다.",
+      "acceptance": "정상 역할의 허용 작업은 성공하고 비허용 역할/완료 상태 변경은 거절되어야 하며 사후 조회의 값도 유지되어야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말",
+        "관리자 도메인 및 파라미터 오타 확인"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "관리자 서비스 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-1",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authentication",
+      "title": "인증 흐름·일회성 검증",
+      "remediation": "인증 결과와 업무 단계 전이를 서버에서 검증하고 nonce·만료·사용 여부를 관리한다. UI 상태와 직원번호 입력을 신뢰하지 않는다.",
+      "acceptance": "정상 인증은 성공하고 만료·재사용·실패 인증은 후속 서버 업무 권한을 얻지 못해야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말",
+        "실제 FIDO/nice 인증 경로와 테스트 연동 확인"
+      ],
+      "automation": "device_required",
+      "owner_role": "인증/모바일 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-2",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-3",
+      "hosts": [
+        "m.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "data_minimization",
+      "title": "브라우저·API 중요정보 최소화",
+      "remediation": "서버 응답에서 불필요한 식별정보를 제거하거나 마스킹한다. 화면 마스킹과 클라이언트 암호화만으로 종결하지 않는다.",
+      "acceptance": "합성 식별값의 정상 업무 조회가 성공하면서 원문과 복원 가능한 불필요한 값이 응답·세션·브라우저에 남지 않아야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/개인정보 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-4",
+      "hosts": [
+        "sfa-ftr.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authorization",
+      "title": "객체 소유권 및 역할 인가",
+      "remediation": "인증된 주체와 객체 소유권을 서버에서 대조하고 모든 조회 경로에 동일한 권한 검사를 적용한다.",
+      "acceptance": "고정 테스트 A/B 객체에서 A의 본인 조회는 성공하고 B 객체 조회는 거부되며 응답에 B 정보가 없어야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거"
+      ],
+      "automation": "fixture_required",
+      "owner_role": "API/업무 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-5",
+      "hosts": [
+        "sfa-ftr.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authentication",
+      "title": "인증 흐름·일회성 검증",
+      "remediation": "인증 결과와 업무 단계 전이를 서버에서 검증하고 nonce·만료·사용 여부를 관리한다. UI 상태와 직원번호 입력을 신뢰하지 않는다.",
+      "acceptance": "정상 인증은 성공하고 만료·재사용·실패 인증은 후속 서버 업무 권한을 얻지 못해야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "device_required",
+      "owner_role": "인증/모바일 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-6",
+      "hosts": [
+        "sfa-ftr.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P1",
+      "category": "authentication",
+      "title": "인증 흐름·일회성 검증",
+      "remediation": "인증 결과와 업무 단계 전이를 서버에서 검증하고 nonce·만료·사용 여부를 관리한다. UI 상태와 직원번호 입력을 신뢰하지 않는다.",
+      "acceptance": "정상 인증은 성공하고 만료·재사용·실패 인증은 후속 서버 업무 권한을 얻지 못해야 한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "device_required",
+      "owner_role": "인증/모바일 개발팀",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-7",
+      "hosts": [
+        "sfa-ftr.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P3",
+      "category": "deployment",
+      "title": "배포물 개발환경 정보 제거",
+      "remediation": "현재 HTML/manifest가 참조하는 배포 번들과 앱 산출물을 검사하고 개발 URL·환경 설정을 빌드 단계에서 제거한다.",
+      "acceptance": "배포 버전과 해시를 기록하고 현재 산출물에 개발망 정보가 없는지 CI 검사와 정상 서비스 스모크 테스트로 확인한다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인"
+      ],
+      "automation": "artifact_review",
+      "owner_role": "빌드/배포 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    },
+    {
+      "id": "M-8",
+      "hosts": [
+        "sfa-ftr.kblife.co.kr"
+      ],
+      "scope": "external",
+      "priority": "P3",
+      "category": "error_handling",
+      "title": "오류 응답 내부정보 제거",
+      "remediation": "서버 예외를 표준 오류 응답으로 변환하고 SQL·스키마·스택 상세는 접근 통제된 서버 로그에만 남긴다.",
+      "acceptance": "격리된 합성 활동에서 정상 변경은 성공하고 실패 응답에는 내부 상세가 없으며 테스트 후 원상 복구되어야 한다. SQL 오류만으로 SQL injection을 확정하지 않는다.",
+      "prerequisites": [
+        "현재 배포 버전·검사 경로 확인",
+        "전용 테스트 계정과 합성 fixture",
+        "정상 대조 성공 증거",
+        "격리 환경·복구 절차 또는 전용 테스트 단말"
+      ],
+      "automation": "isolated_environment",
+      "owner_role": "API/운영 담당",
+      "source": "docs/kblife-report.md; docs/kblife-artex-review.md"
+    }
+  ]
+}

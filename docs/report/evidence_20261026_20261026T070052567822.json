@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-26",
+  "generated_at": "2026-10-26T07:00:00.572488+09:00",
+  "historical_cases": 24,
+  "vulnerability_verdict": "not_verified",
+  "observations": [
+    {
+      "host": "www.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:00.619023+09:00"
+    },
+    {
+      "host": "m.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:05.808518+09:00"
+    },
+    {
+      "host": "omobile.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:19.049821+09:00"
+    },
+    {
+      "host": "id.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:24.151654+09:00"
+    },
+    {
+      "host": "www.sfa.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:29.221531+09:00"
+    },
+    {
+      "host": "www.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:30.244201+09:00"
+    },
+    {
+      "host": "m.kbgoldenlife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:35.328661+09:00"
+    },
+    {
+      "host": "sfa-ftr.kblife.co.kr",
+      "status": "connection_failed",
+      "attempted": false,
+      "observed_at": "2026-10-26T07:00:40.411213+09:00"
+    }
+  ],
+  "analysis": {
+    "artex": "healthy",
+    "ai": "ok",
+    "recommendations": [
+      {
+        "case_id": "M-1",
+        "reason": "test_prerequisites"
+      },
+      {
+        "case_id": "M-5",
+        "reason": "authentication_boundary"
+      },
+      {
+        "case_id": "M-6",
+        "reason": "authentication_boundary"
+      },
+      {
+        "case_id": "W-7",
+        "reason": "authorization_boundary"
+      },
+      {
+        "case_id": "W-9",
+        "reason": "data_minimization"
+      }
+    ],
+    "provider": "openai",
+    "model": "gpt-6-astra"
+  },
+  "changes": [
+    "전일 관찰 근거 없음 — 신규 기준선이며 취약점 신규 발견을 의미하지 않음."
+  ],
+  "catalog_sha256": "fa7229072a87b194ed214ecd3ebbdab978439a9660bab68cebd9d4111b629e8b"
+}

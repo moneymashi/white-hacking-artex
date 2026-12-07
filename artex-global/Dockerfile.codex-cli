@@ -1,0 +1,7 @@
+FROM python@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+LABEL org.opencontainers.image.version="codex-cli-bridge-20261206.2"
+COPY dist/codex-native /opt/codex/codex
+COPY dist/codex-bridge /app/codex-bridge
+USER 1000:1000
+WORKDIR /work
+ENTRYPOINT ["/app/codex-bridge"]

@@ -1,0 +1,54 @@
+{
+  "verified_at": "2026-10-20T00:05:45.119463+09:00",
+  "profile": {
+    "id": 1,
+    "name": "KB라이프 로컬 Qwen3.8-27B",
+    "format": "openai",
+    "model": "qwen38-27b",
+    "base_url": "http://100.119.60.112:8002/v1",
+    "context_window_k": 60,
+    "streaming": true,
+    "max_tokens": 8192,
+    "rate_per_second": 1,
+    "rate_per_minute": 20,
+    "is_default": true
+  },
+  "authentication": "Endpoint accepted the non-secret placeholder local-no-auth. No OpenAI/Anthropic secret or Codex login credential was used.",
+  "server_model_context_limit": 61440,
+  "checks": {
+    "artex_saved_profile_connection": {
+      "latency_ms": 2083,
+      "model": "qwen38-27b",
+      "ok": true,
+      "reply": "OK"
+    },
+    "artex_model_list": {
+      "models": [
+        "qwen38-27b",
+        "qwen"
+      ],
+      "ok": true
+    },
+    "runtime_provider_matches_active_profile": true,
+    "container_streaming": "passed",
+    "automatic_function_call": "passed; one synthetic non-executable function",
+    "tool_result_roundtrip": "passed",
+    "korean_response": "연결 확인 완료",
+    "default_profile_readback": "passed",
+    "llm_pool_enabled": false,
+    "llm_record": false,
+    "notify_enabled": false,
+    "target_task_count": 0,
+    "enabled_interval_trigger_count": 0
+  },
+  "limits": [
+    "Tool-call transport was tested with synthetic messages; no tool code was executed.",
+    "No KB Life report, customer data, target request, or vulnerability task was sent to this model.",
+    "Full agent workflow, long-context behavior, and vulnerability-analysis quality remain untested."
+  ],
+  "codex_cli": {
+    "installed_version": "0.163.0",
+    "direct_artex_provider": false,
+    "note": "Custom adapter/integration would be required; no Codex credentials were read or copied."
+  }
+}

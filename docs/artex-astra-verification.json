@@ -1,0 +1,19 @@
+{
+  "profile_id": 3,
+  "model": "gpt-6-astra",
+  "connection_ok": true,
+  "latency_ms": 2544,
+  "is_default": true,
+  "pool_exclude": true,
+  "external_company_evidence_transmitted": true,
+  "test_kind": "synthetic_connection_and_approved_daily_summary",
+  "format": "openai-responses",
+  "reasoning_effort": "high",
+  "daily_analysis_evidence": "docs/report/evidence_20261025_20261025T124725948607.json",
+  "daily_analysis_status": "ok",
+  "daily_reasoning_effort": "medium",
+  "daily_max_completion_tokens": 4096,
+  "tasks_created": 0,
+  "verified_at": "2026-10-25T12:47:21.554083+09:00",
+  "unit_tests_passed": 42
+}
